@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css">
+    <script src="script.js"></script>
+</head>
+
+<body onload="includeHTML(), renderImgGallery()">
+    <header class="header_main" w3-include-html="templates/header.html"></header>
+
+    <main>
+        <section id="img_gallery" class="img_gallery"></section>
+        <dialog class="gallery_dialog" id="gallery_item_dialog"></dialog>
+    </main>
+
+    <footer w3-include-html="templates/footer.html"></footer>
+
+</body>
+
+</html>

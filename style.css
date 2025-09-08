@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: 'Akatab';
+    background-color: #141825;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+
+}
+
+.header_main {
+    height: 150px;
+    background-color: #1f2437;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+.header_main img {
+    height: 150px;
+    width: 300px;
+    object-fit: contain;
+    margin-left: 36px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img_gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 16px;
+
+}
+
+.gallery_item {
+    height: 175px;
+    width: 175px;
+    object-fit: cover;
+    cursor: pointer;
+    margin: 8px;
+    border-radius: 15px;
+}
+
+.gallery_dialog {
+    overflow: hidden;
+    padding: 0;
+    border: none;
+    height: 75vh;
+    width: 75vw;
+    border-radius: 10px;
+}
+
+dialog.gallery_dialog::backdrop {
+    background-color: black;
+    opacity: 0.5;
+}
+
+.gallery_dialog img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.dialog_header {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.dialog_header img {
+    height: 48px;
+    width: 48px;
+}
+
+footer {
+    height: 150px;
+    background-color: #1f2437;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
