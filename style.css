@@ -1,7 +1,12 @@
+:root {
+    --primary-color: #141825;
+    --secondary-color: #1f2437;
+}
+
 body {
     margin: 0;
     font-family: 'Akatab';
-    background-color: #141825;
+    background-color: var(--primary-color);
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -11,7 +16,7 @@ body {
 
 .header_main {
     height: 150px;
-    background-color: #1f2437;
+    background-color: var(--secondary-color);
     display: flex;
     justify-content: flex-start;
     align-items: center;
@@ -50,6 +55,10 @@ main {
     border-radius: 15px;
 }
 
+.gallery_item:hover {
+    filter: grayscale(0.9);
+}
+
 .gallery_dialog {
     overflow: hidden;
     padding: 0;
@@ -57,6 +66,10 @@ main {
     height: 75vh;
     width: 75vw;
     border-radius: 10px;
+}
+
+.gallery_dialog:focus {
+    outline: none;
 }
 
 dialog.gallery_dialog::backdrop {
@@ -73,21 +86,33 @@ dialog.gallery_dialog::backdrop {
 .dialog_header {
     display: flex;
     justify-content: space-between;
+    align-items: flex-end;
     position: absolute;
     background-color: transparent;
     box-shadow: none;
+    width: 100%;
+    height: 50%;
 }
 
 .dialog_header img {
+    cursor: pointer;
     height: 48px;
     width: 48px;
 }
 
+
 footer {
     height: 150px;
-    background-color: #1f2437;
+    background-color: var(--secondary-color);
     display: flex;
     justify-content: center;
     align-items: center;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+@media(max-width: 500px) {
+    .header_main img {
+        height: 100px;
+        width: 200px;
+    }
 }
